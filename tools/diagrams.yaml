@@ -308,3 +308,226 @@ diagrams:
       - { icon: "🏢", title: 기업·커뮤니케이션, desc: "README의 *분야 이름*", ex: "스킬별 분류는 미확인", color: amber }
       - { icon: "📄", title: 문서 스킬, desc: "README의 *분야 이름*", ex: "docx·pdf·pptx·xlsx 폴더 포함", color: emerald }
     note: "어느 스킬이 어느 분야인지는 *읽은 페이지에 없어* 적지 않았습니다"
+
+  # ───────────── 03장 내 스킬 만들기 ─────────────
+  - file: p03-1-comic-find.png
+    kicker: 03-1 · 스킬 후보 찾기
+    layout: comic
+    columns: 2
+    title: "같은 말을 *세 번* 했다면 후보 — 4컷"
+    subtitle: 후보를 찾는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🔁 💬
+      bubbles:
+      - {who: 🐣, side: left, text: '이번 주에도 *같은 부탁*을 했어요.'}
+      caption: 반복
+    - color: amber
+      scene: 📝 🔍
+      bubbles:
+      - {who: 🦊, side: right, text: '*어떤 말*이었는지 적어 봐.'}
+      caption: 적어 보기
+    - color: cyan
+      scene: ✅ 🎯
+      bubbles:
+      - {who: 🦊, side: right, text: '*짧고 위험이 낮은* 일부터 하나만 골라.'}
+      caption: 하나만
+    - color: emerald
+      scene: 📂 😊
+      bubbles:
+      - {who: 🐣, side: left, text: '*지난 결과물*을 가상으로 바꿔 모을게요!'}
+      caption: 재료 모으기
+    note: "후보는 *반복한 말·수정·서식*에서 찾고, 첫 스킬은 *작은 것 하나*로 시작합니다"
+
+  - file: p03-1-cards-paths.png
+    kicker: 03-1 · 후보 찾는 길
+    layout: cards
+    columns: 3
+    title: "스킬 후보를 찾는 *세 가지 길*"
+    subtitle: 저자가 정리한 방법 (공식 기준 아님)
+    cards:
+      - { icon: "💬", title: 반복한 말, desc: "같은 문장을 *붙여 넣은* 곳", ex: "합니다체로, 세 줄로", color: teal }
+      - { icon: "✏️", title: 반복한 수정, desc: "같은 수정을 *세 번* 한 것", ex: "표로 정리해 줘", color: amber }
+      - { icon: "📋", title: 반복한 서식, desc: "*같은 모양*으로 만드는 문서", ex: "주간 보고, 회의록", color: cyan }
+    note: "후보가 많으면 *결과가 짧고 위험이 낮은* 것 하나만 고릅니다"
+
+  - file: p03-2-comic-creator.png
+    kicker: 03-2 · skill-creator
+    layout: comic
+    columns: 2
+    title: "*질문에 답하면* 스킬이 됩니다 — 4컷"
+    subtitle: 도우미에게 인터뷰받는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🧩 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '파일은 *어떻게* 쓰죠?'}
+      caption: 걱정
+    - color: amber
+      scene: 🛠️ 💬
+      bubbles:
+      - {who: 🦊, side: right, text: '*만들기 도우미*가 질문해 줄 거야.'}
+      caption: 도우미
+    - color: cyan
+      scene: 📋 ✍️
+      bubbles:
+      - {who: 🐣, side: left, text: '*무엇을·언제·어떤 모양*인지 답했어요.'}
+      caption: 답하기
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '나온 파일은 *내 말로 고쳐* 쓰는 거 알지?'}
+      caption: 내 말로
+    note: "skill-creator는 *무엇을·언제·결과의 모양*을 묻습니다. 만들어진 파일은 *내가 읽고 고칩니다*"
+
+  - file: p03-2-cards-questions.png
+    kicker: 03-2 · 도우미의 질문
+    layout: cards
+    columns: 2
+    title: "skill-creator가 *묻는 것*"
+    subtitle: skill-creator 안내문 기준 (2026-12-16 열람)
+    cards:
+      - { icon: "🎯", title: 무엇을, desc: "클로드가 *무엇을* 할 수 있어야 하나", ex: "일 한 문장", color: teal }
+      - { icon: "⏰", title: 언제, desc: "*언제* 이 스킬이 쓰여야 하나", ex: "평소 부탁하는 말", color: amber }
+      - { icon: "📐", title: 결과의 모양, desc: "기대하는 *결과의 모양*은", ex: "지난 결과물·서식", color: cyan }
+      - { icon: "🧪", title: 시험 문장, desc: "잘 되는지 *시험 문장*을 만들까", ex: "가상 입력 2~3개", color: emerald }
+    note: "답은 03-1에서 모은 *메모*로 준비하면 됩니다"
+
+  - file: p03-3-comic-read.png
+    kicker: 03-3 · SKILL.md 읽기
+    layout: comic
+    columns: 2
+    title: "*글*이니까 읽을 수 있어요 — 4컷"
+    subtitle: 파일을 읽어 보는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📄 😮
+      bubbles:
+      - {who: 🐣, side: left, text: '코드가 아니라 *글*이네요?'}
+      caption: 글이에요
+    - color: amber
+      scene: 🏷️ 📖
+      bubbles:
+      - {who: 🦊, side: right, text: '위에는 *이름과 설명*, 아래는 *지침*이야.'}
+      caption: 두 부분
+    - color: cyan
+      scene: ✂️ 💡
+      bubbles:
+      - {who: 🦊, side: right, text: '*필요한 것만* 짧게, 이유와 함께 써.'}
+      caption: 짧게
+    - color: emerald
+      scene: ✏️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '제 *순서와 말투*로 고칠게요!'}
+      caption: 고치기
+    note: "머리말은 *불려도 되는지* 판단하는 근거, 지침은 *불렸을 때 따라 할 방법*입니다"
+
+  - file: p03-3-cards-parts.png
+    kicker: 03-3 · 파일의 두 부분
+    layout: cards
+    columns: 2
+    title: "SKILL.md의 *두 부분*"
+    subtitle: Agent Skills 공식 개요 기준 (2026-12-16)
+    cards:
+      - { icon: "🏷️", title: 머리말, desc: "*이름과 설명*. 불려도 되는지 판단하는 근거", ex: "name · description", color: teal }
+      - { icon: "📖", title: 지침, desc: "불렸을 때 *따라 할 방법*", ex: "순서·규칙·하지 않을 일", color: amber }
+    note: "머리말은 *짧고 구체적으로*, 지침은 *필요한 것만 이유와 함께*"
+
+  - file: p03-4-comic-upload.png
+    kicker: 03-4 · 올리고 시험하기
+    layout: comic
+    columns: 2
+    title: "*ZIP*으로 묶어 올리고 써 봅니다 — 4컷"
+    subtitle: 처음 스킬을 올리는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📁 🗜️
+      bubbles:
+      - {who: 🐣, side: left, text: '폴더째 *ZIP*으로 묶었어요.'}
+      caption: ZIP
+    - color: amber
+      scene: ⬆️ ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '폴더 이름이 *스킬 이름과 같아야* 해.'}
+      caption: 이름 맞추기
+    - color: cyan
+      scene: 🔘 🧪
+      bubbles:
+      - {who: 🐣, side: left, text: '스위치 켜고 *세 가지 문장*으로 시험할게요.'}
+      caption: 시험
+    - color: emerald
+      scene: 👀 🎉
+      bubbles:
+      - {who: 🦊, side: right, text: '*사고 과정*에서 스킬이 불렸는지도 봐.'}
+      caption: 확인
+    note: "올린 스킬은 *공유하기 전까지 나에게만* 보입니다"
+
+  - file: p03-4-flow-upload.png
+    kicker: 03-4 · 올리는 순서
+    layout: flow
+    title: "스킬을 올리는 *네 걸음*"
+    subtitle: 공식 도움말 기준 (2026-12-16) · 화면은 바뀔 수 있음
+    steps:
+      - { icon: "🗜️", title: ZIP으로 묶기, desc: "*폴더째* 묶기\n이름은 스킬 이름과 같게", color: teal, ex: "my-skill.zip" }
+      - { icon: "🧭", title: Plugins 열기, desc: "사이드바의\n*Plugins* 로 이동", color: amber, ex: "claude.ai/plugins" }
+      - { icon: "⬆️", title: 올리기, desc: "*Add > Upload plugin*\n에서 ZIP 선택", color: cyan, ex: "Your plugins 에 표시" }
+      - { icon: "🔘", title: 켜고 시험, desc: "스위치를 켜고\n*시험 문장*으로 확인", color: emerald, ex: "사고 과정 확인" }
+
+  - file: p03-4-cards-tests.png
+    kicker: 03-4 · 시험 세 종류
+    layout: cards
+    columns: 3
+    title: "시험 문장 *세 종류*"
+    subtitle: Anthropic 블로그 안내(2025-11-19)를 이 책이 풀어 정리했습니다
+    cards:
+      - { icon: "✅", title: 평소 요청, desc: "설계한 대로 *불려야* 하는 요청", ex: "이번 주 보고 정리해 줘", color: teal }
+      - { icon: "🧩", title: 가장자리 요청, desc: "재료가 부족하거나 *특이한* 경우", ex: "한 일이 하나뿐인 보고", color: amber }
+      - { icon: "🚫", title: 범위 밖 요청, desc: "*불리지 말아야* 하는 요청", ex: "여행 계획 짜 줘", color: cyan }
+    note: "*불려야 할 때*와 *불리면 안 될 때*를 모두 시험합니다"
+
+  - file: p03-5-comic-description.png
+    kicker: 03-5 · 설명 한 줄
+    layout: comic
+    columns: 2
+    title: "*설명 한 줄*이 열쇠입니다 — 4컷"
+    subtitle: 설명을 고치는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🚪 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '스킬을 잘 썼는데 *안 불려요*.'}
+      caption: 문제
+    - color: amber
+      scene: 🏷️ 🔑
+      bubbles:
+      - {who: 🦊, side: right, text: '클로드는 평소 *이름과 설명*만 봐.'}
+      caption: 열쇠
+    - color: cyan
+      scene: 📝 🎯
+      bubbles:
+      - {who: 🦊, side: right, text: '*하는 일 + 언제 쓰는지*를 같이 적어.'}
+      caption: 두 가지
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*불릴 문장·안 불릴 문장*으로 시험할게요!'}
+      caption: 시험
+    note: "설명에는 *무엇을 하는지*와 *언제 쓰는지*를 모두 적고, 부탁하는 말을 넣습니다"
+
+  - file: p03-5-compare-good-bad.png
+    kicker: 03-5 · 설명 비교
+    layout: compare
+    title: 설명 한 줄, *막연함*과 *구체적*
+    subtitle: 가상의 예시 (직접 시험한 것이 아님)
+    left:
+      title: 막연한 설명
+      items:
+        - "*보고서를 도와줍니다.*"
+        - "어떤 보고서인지 *알 수 없음*"
+        - "언제 불러야 할지 *알 수 없음*"
+    right:
+      title: 구체적인 설명
+      items:
+        - "*팀 주간 보고 초안*을 정해진 순서로 정리합니다."
+        - "*주간 보고·이번 주 정리*를 부탁할 때 사용합니다."
+        - "월간 보고에는 사용하지 않습니다."
