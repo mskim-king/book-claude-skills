@@ -27,3 +27,7 @@
   - [05-2. 엉뚱할 때 불릴 때](pages/05-2-wrong.md)
   - [05-3. 결과가 들쭉날쭉할 때](pages/05-3-unstable.md)
   - [05-4. 업로드가 실패할 때](pages/05-4-upload-fail.md)
+- [06. 다듬고 키우기](pages/06-improve.md)
+  - [06-1. 테스트 문장 세트 만들기: 전후 비교](pages/06-1-test.md)
+  - [06-2. 스킬 여러 개 정리하기](pages/06-2-organize.md)
+  - [06-3. 버전 관리: 고친 이력 남기기](pages/06-3-version.md)
