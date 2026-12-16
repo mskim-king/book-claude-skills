@@ -6,4 +6,140 @@ theme:
   secondary: amber
   style: fun
 
-diagrams: []
+diagrams:
+
+  # ───────────── 01장 스킬이 뭔가요? ─────────────
+  - file: p01-1-comic-overview.png
+    kicker: 01-1 · 한 장으로 보는 스킬
+    layout: comic
+    columns: 2
+    title: "같은 설명은 *한 번만* — 4컷"
+    subtitle: 스킬을 처음 알게 된 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📋 😩
+      bubbles:
+      - {who: 🐣, side: left, text: '보고서 양식을 *매번* 설명하느라 지쳐요.'}
+      caption: 반복되는 설명
+    - color: amber
+      scene: 📁 📖
+      bubbles:
+      - {who: 🦊, side: right, text: '*스킬*로 적어 두면 돼. 업무 매뉴얼 같은 거야.'}
+      caption: 매뉴얼로 적기
+    - color: cyan
+      scene: 🏷️ 🎯
+      bubbles:
+      - {who: 🦊, side: right, text: '평소엔 *이름과 설명*만 알고 있다가 맞는 요청에만 꺼내 봐.'}
+      caption: 필요할 때만
+    - color: emerald
+      scene: ✅ 🎉
+      bubbles:
+      - {who: 🐣, side: left, text: '이제 *한 번만* 적어 두면 되겠네요!'}
+      caption: 한 번만 적기
+    note: "스킬은 *일하는 방법을 적은 폴더*입니다. 클로드는 맞는 요청이 올 때만 본문을 읽습니다"
+
+  - file: p01-1-cards-folder.png
+    kicker: 01-1 · 스킬 폴더
+    layout: cards
+    columns: 3
+    title: "스킬 폴더 안에는 *무엇*이 들어 있나"
+    subtitle: Agent Skills 공식 개요 기준 (2026-12-16 확인)
+    cards:
+      - { icon: "📄", title: SKILL.md, desc: "*꼭 필요한* 파일. 머리말에 이름·설명", ex: "name · description", color: teal }
+      - { icon: "📚", title: 참고 자료 파일, desc: "*필요할 때만* 읽는 추가 안내서", ex: "공식 예: FORMS.md", color: amber }
+      - { icon: "⚙️", title: 스크립트 폴더, desc: "*선택 사항*. 코드를 함께 넣을 때", ex: "공식 예: scripts/", color: cyan }
+    note: "비개발자는 *SKILL.md 하나*로 시작해도 충분합니다"
+
+  - file: p01-1-flow-load.png
+    kicker: 01-1 · 스킬이 쓰이는 길
+    layout: flow
+    title: "*설명*은 항상, *본문*은 필요할 때만"
+    subtitle: 점진적 공개 (Agent Skills 공식 개요 기준)
+    steps:
+      - { icon: "🏷️", title: 시작할 때, desc: "*이름과 설명*만\n불러 둠", color: teal, ex: "name · description" }
+      - { icon: "🎯", title: 요청이 맞을 때, desc: "*설명과 맞는*\n요청이 오면", color: amber, ex: "스킬 선택" }
+      - { icon: "📖", title: 본문 읽기, desc: "*SKILL.md*\n본문을 읽음", color: cyan, ex: "지침 따르기" }
+      - { icon: "📎", title: 필요하면, desc: "*함께 든 자료*\n를 이용", color: emerald, ex: "참고 파일·스크립트" }
+
+  - file: p01-2-comic-compare.png
+    kicker: 01-2 · 프롬프트와 스킬
+    layout: comic
+    columns: 2
+    title: "한 번이면 *프롬프트*, 반복이면 *스킬* — 4컷"
+    subtitle: 둘을 헷갈리는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 💬 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '프롬프트랑 스킬이 *뭐가 달라요*?'}
+      caption: 질문
+    - color: amber
+      scene: 1️⃣ 💬
+      bubbles:
+      - {who: 🦊, side: right, text: '*오늘 한 번* 시키는 말이 프롬프트야.'}
+      caption: 한 번이면 프롬프트
+    - color: cyan
+      scene: 🔁 📁
+      bubbles:
+      - {who: 🦊, side: right, text: '*또 쓸 방법*은 적어 두면 스킬이 돼.'}
+      caption: 반복이면 스킬
+    - color: emerald
+      scene: 🤔 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*또 할 일*인지부터 따져 볼게요!'}
+      caption: 기준
+    note: "기준은 하나입니다. *이 말을 앞으로 또 할까?*"
+
+  - file: p01-2-cards-compare.png
+    kicker: 01-2 · 두 가지 비교
+    layout: cards
+    columns: 2
+    title: "프롬프트와 스킬, *무엇이 다른가*"
+    subtitle: 공식 문서의 구분을 이 책이 풀어 정리했습니다 (2026-12-16)
+    cards:
+      - { icon: "💬", title: 프롬프트, desc: "*일회성* 작업을 위한 대화 수준의 지시", ex: "대화창에 적음", color: teal }
+      - { icon: "📘", title: 스킬, desc: "*필요할 때* 불러 쓰는 방법 묶음", ex: "SKILL.md 에 적음", color: amber }
+    note: "프로젝트·MCP와의 차이는 공식 설명을 *확인하지 못해* 이 책은 단정하지 않습니다"
+
+  - file: p01-3-comic-fit.png
+    kicker: 01-3 · 스킬로 만들 일 가르기
+    layout: comic
+    columns: 2
+    title: "*반복·규칙·모양*이 있으면 스킬 — 4컷"
+    subtitle: 업무를 점검하는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📝 🔁
+      bubbles:
+      - {who: 🐣, side: left, text: '주간 보고는 *매주* 같은 순서로 써요.'}
+      caption: 반복
+    - color: amber
+      scene: 📐 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '*순서와 서식*이 정해져 있네. 스킬 후보야!'}
+      caption: 규칙과 모양
+    - color: cyan
+      scene: 🔒 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '단, *고객 정보*는 스킬에 넣지 마.'}
+      caption: 넣지 않을 것
+    - color: emerald
+      scene: 👀 🎉
+      bubbles:
+      - {who: 🐣, side: left, text: '결과는 *제가 확인*하고 쓸게요!'}
+      caption: 마지막 확인
+    note: "스킬로 만든 결과도 *사람이 확인*한 뒤에 씁니다"
+
+  - file: p01-3-cards-checklist.png
+    kicker: 01-3 · 5가지 질문
+    layout: cards
+    columns: 3
+    title: "스킬로 만들기 전 *5가지 질문*"
+    subtitle: 저자가 정리한 판단 기준 (공식 기준 아님)
+    cards:
+      - { icon: "🔁", title: 반복, desc: "앞으로 *3번 이상* 할 일인가", color: teal }
+      - { icon: "📋", title: 규칙, desc: "순서·규칙을 *말로 설명*할 수 있나", color: amber }
+      - { icon: "📐", title: 모양, desc: "결과의 *서식·말투*가 정해져 있나", color: cyan }
+      - { icon: "🔒", title: 비밀, desc: "*민감한 정보* 없이 쓸 수 있나", color: violet }
+      - { icon: "👀", title: 확인, desc: "결과를 *내가 확인*할 수 있나", color: emerald }
+    note: "5개가 모두 *예*이면 03장에서 만들어 봅니다"
