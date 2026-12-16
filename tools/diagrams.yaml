@@ -143,3 +143,168 @@ diagrams:
       - { icon: "🔒", title: 비밀, desc: "*민감한 정보* 없이 쓸 수 있나", color: violet }
       - { icon: "👀", title: 확인, desc: "결과를 *내가 확인*할 수 있나", color: emerald }
     note: "5개가 모두 *예*이면 03장에서 만들어 봅니다"
+
+  # ───────────── 02장 바로 써 보기 ─────────────
+  - file: p02-1-comic-toggle.png
+    kicker: 02-1 · 스킬 켜고 끄기
+    layout: comic
+    columns: 2
+    title: "스킬 *스위치*는 설정에 있습니다 — 4컷"
+    subtitle: 스킬을 찾는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: ⚙️ 🔍
+      bubbles:
+      - {who: 🐣, side: left, text: '스킬은 *어디서* 켜요?'}
+      caption: 질문
+    - color: amber
+      scene: 🧭 📂
+      bubbles:
+      - {who: 🦊, side: right, text: '*설정*의 기능 메뉴에서 코드 실행부터 확인해.'}
+      caption: 먼저 설정
+    - color: cyan
+      scene: 🔘 📋
+      bubbles:
+      - {who: 🦊, side: right, text: '스킬 목록에서 *스위치*를 켜고 끄면 돼.'}
+      caption: 스위치
+    - color: emerald
+      scene: 📖 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '화면이 다르면 *공식 도움말*을 볼게요!'}
+      caption: 화면이 다르면
+    note: "메뉴 이름은 자주 바뀝니다. 화면이 다르면 *공식 도움말*이 우선입니다"
+
+  - file: p02-1-flow-path.png
+    kicker: 02-1 · 켜는 순서
+    layout: flow
+    title: "스킬을 켜는 *세 걸음*"
+    subtitle: 공식 도움말 기준 · 개인 계정 (2026-12-16)
+    steps:
+      - { icon: "⚙️", title: 설정 열기, desc: "*Settings* 에서\nCapabilities 로", color: teal, ex: "개인 계정" }
+      - { icon: "🧰", title: 기능 확인, desc: "*코드 실행·파일 생성*\n이 켜져 있나", color: amber, ex: "회색이면 여기부터" }
+      - { icon: "🔘", title: 스위치, desc: "*스킬 목록*에서\n스위치 켜기", color: cyan, ex: "끌 때도 같은 스위치" }
+
+  - file: p02-2-comic-files.png
+    kicker: 02-2 · 문서·표·PDF·슬라이드
+    layout: comic
+    columns: 2
+    title: "*말로 부탁*하면 파일이 됩니다 — 4컷"
+    subtitle: 슬라이드를 부탁하는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📝 🎯
+      bubbles:
+      - {who: 🐣, side: left, text: '회의용 *슬라이드*가 필요해요.'}
+      caption: 필요한 것
+    - color: amber
+      scene: 📐 👥
+      bubbles:
+      - {who: 🦊, side: right, text: '*목적·읽을 사람·모양·재료*를 같이 말해 줘.'}
+      caption: 네 가지
+    - color: cyan
+      scene: 📊 ✨
+      bubbles:
+      - {who: 🐣, side: left, text: '*5장*, 장마다 세 줄로 부탁했어요.'}
+      caption: 부탁하기
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '나온 뒤엔 *내용을 꼭 읽어* 봐.'}
+      caption: 확인
+    note: "파일 종류는 *말로만* 알려 주면 됩니다. 결과는 *읽고 확인*한 뒤에 씁니다"
+
+  - file: p02-2-cards-four.png
+    kicker: 02-2 · 기본 제공 스킬
+    layout: cards
+    columns: 2
+    title: "문서용 스킬 *네 가지*"
+    subtitle: 공식 도움말·개발자 문서 기준 (2026-12-16)
+    cards:
+      - { icon: "📊", title: 엑셀(xlsx), desc: "*표*를 만들고 다룹니다", ex: "집계·목록 정리", color: emerald }
+      - { icon: "📝", title: 워드(docx), desc: "*문서*를 만듭니다", ex: "보고서·안내문", color: cyan }
+      - { icon: "🎞️", title: 파워포인트(pptx), desc: "*슬라이드*를 만듭니다", ex: "회의·발표 자료", color: amber }
+      - { icon: "📄", title: PDF(pdf), desc: "*PDF*를 만들고 다룹니다", ex: "배포용 문서", color: teal }
+    note: "코드 실행·파일 생성이 *켜져 있으면* 클로드가 알아서 씁니다"
+
+  - file: p02-3-comic-revise.png
+    kicker: 02-3 · 고쳐 달라고 하기
+    layout: comic
+    columns: 2
+    title: "*어디를·어떻게·그대로*, 세 가지 — 4컷"
+    subtitle: 수정을 요청하는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🤔 📄
+      bubbles:
+      - {who: 🐣, side: left, text: '"*더 좋게*"라고 했더니 다 바뀌었어요.'}
+      caption: 막연한 부탁
+    - color: amber
+      scene: 📍 ✏️
+      bubbles:
+      - {who: 🦊, side: right, text: '*어디를* 어떻게 고칠지 짚어 줘.'}
+      caption: 위치와 모양
+    - color: cyan
+      scene: 🔒 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '*그대로 둘 것*도 꼭 알려 줘.'}
+      caption: 그대로
+    - color: emerald
+      scene: 🔁 💡
+      bubbles:
+      - {who: 🐣, side: left, text: '같은 말을 *세 번* 했네요. 스킬 후보예요!'}
+      caption: 반복 신호
+    note: "한 번에 *한두 가지*만 고치면 결과를 비교하기 쉽습니다"
+
+  - file: p02-3-cards-three.png
+    kicker: 02-3 · 세 요소
+    layout: cards
+    columns: 3
+    title: "고쳐 달라는 말의 *세 요소*"
+    subtitle: 저자가 정리한 요령 (공식 기준 아님)
+    cards:
+      - { icon: "📍", title: 어디를, desc: "고칠 *위치*를 짚기", ex: "슬라이드 3장 요약", color: teal }
+      - { icon: "✏️", title: 어떻게, desc: "원하는 *모습*을 말하기", ex: "20자 안쪽으로", color: amber }
+      - { icon: "🔒", title: 그대로, desc: "*바꾸지 말 것* 알리기", ex: "제목과 숫자", color: cyan }
+    note: "막연한 말보다 *위치와 모양*이 확인하기 쉽습니다"
+
+  - file: p02-4-comic-examples.png
+    kicker: 02-4 · 공식 예제 스킬
+    layout: comic
+    columns: 2
+    title: "다른 *스킬은 어떻게 생겼나* 읽어 보기 — 4컷"
+    subtitle: 예제 저장소를 둘러보는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📚 🔎
+      bubbles:
+      - {who: 🐣, side: left, text: '스킬을 *직접 만들기 전*에 뭘 보면 좋죠?'}
+      caption: 질문
+    - color: amber
+      scene: 🗂️ 📄
+      bubbles:
+      - {who: 🦊, side: right, text: '*공식 예제*의 SKILL.md를 읽어 봐. 글이라 읽을 수 있어.'}
+      caption: 읽어 보기
+    - color: cyan
+      scene: 🏷️ 📝
+      bubbles:
+      - {who: 🐣, side: left, text: '*이름과 설명*을 이렇게 쓰는구나!'}
+      caption: 형태 배우기
+    - color: emerald
+      scene: ⚠️ ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '쓰기 전엔 *직접 시험*해 보는 거 잊지 마.'}
+      caption: 시험
+    note: "공식 예제도 *시연과 교육 목적*입니다. 중요한 일에 쓰기 전에 *직접 시험*하세요"
+
+  - file: p02-4-cards-groups.png
+    kicker: 02-4 · 저장소의 네 분야
+    layout: cards
+    columns: 2
+    title: "예제 스킬은 *네 분야*로 묶입니다"
+    subtitle: anthropics/skills README 기준 (2026-12-16) · 스킬별 분류는 확인하지 못함
+    cards:
+      - { icon: "🎨", title: 크리에이티브·디자인, desc: "README의 *분야 이름*", ex: "스킬별 분류는 미확인", color: violet }
+      - { icon: "🛠️", title: 개발·기술, desc: "README의 *분야 이름*", ex: "스킬별 분류는 미확인", color: cyan }
+      - { icon: "🏢", title: 기업·커뮤니케이션, desc: "README의 *분야 이름*", ex: "스킬별 분류는 미확인", color: amber }
+      - { icon: "📄", title: 문서 스킬, desc: "README의 *분야 이름*", ex: "docx·pdf·pptx·xlsx 폴더 포함", color: emerald }
+    note: "어느 스킬이 어느 분야인지는 *읽은 페이지에 없어* 적지 않았습니다"
