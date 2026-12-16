@@ -531,3 +531,256 @@ diagrams:
         - "*팀 주간 보고 초안*을 정해진 순서로 정리합니다."
         - "*주간 보고·이번 주 정리*를 부탁할 때 사용합니다."
         - "월간 보고에는 사용하지 않습니다."
+
+  # ───────────── 04장 직군별 레시피 ─────────────
+  - file: p04-1-comic-writing.png
+    kicker: 04-1 · 글쓰기
+    layout: comic
+    columns: 2
+    title: "글쓰기 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: ✍️ 😩
+      bubbles:
+      - {who: 🐣, side: left, text: "글마다 *문체 설명*을 또 했어요."}
+      caption: 상황
+    - color: amber
+      scene: 📚 🔍
+      bubbles:
+      - {who: 🦊, side: right, text: "지난 글에서 *규칙 5개*를 뽑아 봐."}
+      caption: 방법
+    - color: cyan
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: "규칙을 *스킬*에 적어 뒀어요."}
+      caption: 적용
+    - color: emerald
+      scene: 👀 🎉
+      bubbles:
+      - {who: 🦊, side: right, text: "초안은 *내가 읽고* 고쳐 쓰는 거 알지?"}
+      caption: 확인
+    note: "*내 글에서 규칙을 뽑아* 스킬에 적고, 초안은 *내가 읽고 고칩니다*"
+
+  - file: p04-1-cards-writing.png
+    kicker: 04-1 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "글쓰기 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*글 초안* 쓰기", ex: "블로그·보도자료", color: teal }
+      - { icon: "📋", title: 순서, desc: "*목적 확인* 후 초안", ex: "제목 후보 3개", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*합니다체·결론 먼저*", ex: "한 문장 50자", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*지어낸 사실* 금지", ex: "확인 필요 표시", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  - file: p04-2-comic-report.png
+    kicker: 04-2 · 보고서·회의록
+    layout: comic
+    columns: 2
+    title: "보고서·회의록 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📝 😮‍💨
+      bubbles:
+      - {who: 🐣, side: left, text: "회의 뒤 *메모 정리*가 일이에요."}
+      caption: 상황
+    - color: amber
+      scene: 📋 🔀
+      bubbles:
+      - {who: 🦊, side: right, text: "*결정·할 일·미정*으로 나누는 스킬이 있으면 돼."}
+      caption: 방법
+    - color: cyan
+      scene: ⏰ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: "담당이 없으면 *'미정'*으로 쓰게 했어요."}
+      caption: 적용
+    - color: emerald
+      scene: ✅ 🎉
+      bubbles:
+      - {who: 🦊, side: right, text: "없는 결정을 *만들지 않는지* 꼭 확인해."}
+      caption: 확인
+    note: "결정·할 일·미정으로 나누고, *메모에 없는 내용은 만들지 않게* 합니다"
+
+  - file: p04-2-cards-report.png
+    kicker: 04-2 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "보고서·회의록 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*회의 메모*를 회의록으로", ex: "정해진 서식", color: teal }
+      - { icon: "📋", title: 순서, desc: "*결정→할 일→미정*", ex: "담당·기한 표", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*없으면 '미정'*", ex: "한 항목 한 문장", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*없는 결정* 만들기", ex: "사람별 평가", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  - file: p04-3-comic-data.png
+    kicker: 04-3 · 엑셀·데이터 정리
+    layout: comic
+    columns: 2
+    title: "엑셀·데이터 정리 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📊 😩
+      bubbles:
+      - {who: 🐣, side: left, text: "매주 같은 표를 *손으로 요약*해요."}
+      caption: 상황
+    - color: amber
+      scene: 📋 🧮
+      bubbles:
+      - {who: 🦊, side: right, text: "*기준과 근거 열*을 정해 스킬로 만들어."}
+      caption: 방법
+    - color: cyan
+      scene: 🔒 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: "올리기 전에 *개인정보 열*은 지웠어요."}
+      caption: 적용
+    - color: emerald
+      scene: ✅ 🎉
+      bubbles:
+      - {who: 🦊, side: right, text: "*합계는 내가 다시 검산*하는 거 잊지 마."}
+      caption: 확인
+    note: "집계 기준과 근거 열을 정하고, *개인정보 열은 올리기 전에* 지웁니다"
+
+  - file: p04-3-cards-data.png
+    kicker: 04-3 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "엑셀·데이터 정리 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*주간 표*를 집계·요약", ex: "합계·전주 대비", color: teal }
+      - { icon: "📋", title: 순서, desc: "*열 확인→집계→근거*", ex: "검산 기록", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*열 이름 그대로*", ex: "빈칸은 추측 금지", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*개인정보 열* 다루기", ex: "없는 숫자 만들기", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  - file: p04-4-comic-planning.png
+    kicker: 04-4 · 기획·마케팅
+    layout: comic
+    columns: 2
+    title: "기획·마케팅 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📣 🤔
+      bubbles:
+      - {who: 🐣, side: left, text: "제안서 문구, *과장은 없는지* 불안해요."}
+      caption: 상황
+    - color: amber
+      scene: 📋 🔎
+      bubbles:
+      - {who: 🦊, side: right, text: "*점검표 스킬*로 표시부터 해 보자."}
+      caption: 방법
+    - color: cyan
+      scene: ✏️ 2️⃣
+      bubbles:
+      - {who: 🐣, side: left, text: "고친 안을 *두 개* 받아 비교했어요."}
+      caption: 적용
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "최종 판단은 *내가*, 전문 분야는 *담당자에게*."}
+      caption: 확인
+    note: "스킬은 *점검과 표시*를 돕고, 최종 판단은 *사람과 담당자*가 합니다"
+
+  - file: p04-4-cards-planning.png
+    kicker: 04-4 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "기획·마케팅 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*문구*를 점검표로 검토", ex: "고친 안 2개", color: teal }
+      - { icon: "📋", title: 순서, desc: "*독자→과장→숫자*", ex: "이유 한 줄씩", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*단정 표현*은 근거 확인", ex: "숫자는 출처 질문", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*경쟁사 비방*·보장 표현", ex: "전문 판단 대신하기", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  - file: p04-5-comic-office.png
+    kicker: 04-5 · 사무·인사·총무
+    layout: comic
+    columns: 2
+    title: "사무·인사·총무 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📢 😅
+      bubbles:
+      - {who: 🐣, side: left, text: "공지는 *매번 비슷*한데 항상 새로 써요."}
+      caption: 상황
+    - color: amber
+      scene: 📋 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "*날짜·장소·문의처*를 확인하는 스킬로 만들자."}
+      caption: 방법
+    - color: cyan
+      scene: ❓ 🔎
+      bubbles:
+      - {who: 🐣, side: left, text: "빠진 항목은 *'확인 필요'*로 표시하게 했어요."}
+      caption: 적용
+    - color: emerald
+      scene: 🔒 🙅
+      bubbles:
+      - {who: 🦊, side: right, text: "*인사·평가*는 스킬 범위에서 빼 둬."}
+      caption: 확인
+    note: "필수 항목이 빠지면 *'확인 필요'*, 민감한 일은 *스킬 범위 밖*으로 둡니다"
+
+  - file: p04-5-cards-office.png
+    kicker: 04-5 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "사무·인사·총무 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*공지문 초안*을 양식대로", ex: "제목·본문·문의처", color: teal }
+      - { icon: "📋", title: 순서, desc: "*필수 항목 확인*→초안", ex: "날짜·장소·대상", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*빠지면 '확인 필요'*", ex: "제목은 한 줄", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*개인정보*·인사 평가", ex: "연락처·주소 넣기", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  - file: p04-6-comic-study.png
+    kicker: 04-6 · 학습·연구
+    layout: comic
+    columns: 2
+    title: "학습·연구 스킬, *이렇게* 만듭니다 — 4컷"
+    subtitle: 레시피를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📖 😵
+      bubbles:
+      - {who: 🐣, side: left, text: "요약에 *없는 출처*가 섞여 있었어요."}
+      caption: 상황
+    - color: amber
+      scene: 📋 🔒
+      bubbles:
+      - {who: 🦊, side: right, text: "*자료에 있는 것만* 쓰게 스킬에 적자."}
+      caption: 방법
+    - color: cyan
+      scene: 📍 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: "인용에 *쪽·절*을 붙이게 했어요."}
+      caption: 적용
+    - color: emerald
+      scene: 👀 🔎
+      bubbles:
+      - {who: 🦊, side: right, text: "붙은 *출처는 내가 열어* 확인해."}
+      caption: 확인
+    note: "*자료에 있는 것만* 요약하게 하고, 출처는 *내가 열어서* 확인합니다"
+
+  - file: p04-6-cards-study.png
+    kicker: 04-6 · 스킬 설계
+    layout: cards
+    columns: 2
+    title: "학습·연구 스킬 *설계 한눈에*"
+    subtitle: 저자가 만든 가상의 설계 (시험하지 않음)
+    cards:
+      - { icon: "📝", title: 일, desc: "*자료*를 요약·출처 정리", ex: "핵심 세 줄", color: teal }
+      - { icon: "📋", title: 순서, desc: "*출처→요약→인용 위치*", ex: "의견은 따로", color: amber }
+      - { icon: "📏", title: 규칙, desc: "*자료에 있는 것만*", ex: "인용엔 쪽·절", color: cyan }
+      - { icon: "🚫", title: 하지 않는 일, desc: "*없는 출처* 만들기", ex: "제목만 보고 요약", color: violet }
+    note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
