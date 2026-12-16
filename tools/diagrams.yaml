@@ -1,0 +1,9 @@
+# 「클로드 스킬로 일 잘하기」 설명 이미지 정의 — 수정 후 python tools/build_diagrams.py
+# 그림 규칙: _관리/이미지_수식_표준안.md 맨 앞 '이 책의 그림 규칙'
+theme:
+  book: "클로드 스킬로 일 잘하기"
+  primary: teal
+  secondary: amber
+  style: fun
+
+diagrams: []

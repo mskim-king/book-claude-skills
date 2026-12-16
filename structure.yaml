@@ -1,0 +1,103 @@
+# 「클로드 스킬로 일 잘하기」 구조 정의 — 이 파일을 고치고 python generate.py 실행
+# 번호 규칙: 위키독스 번호는 '장-순번'(예: 03-2)입니다.
+# (가제) 책 제목·시리즈 편입(VOL.8) 여부는 아직 정하지 않았습니다. 정해지면 book·series 를 고칩니다.
+book:
+  title: "클로드 스킬로 일 잘하기"
+  subtitle: "코드 없이 따라 하는 비개발자 실무 가이드"
+  author: 저자명
+  audience: 클로드를 쓰지만 같은 설명을 매번 반복하는 직장인, 보고서·글쓰기·데이터 정리 같은 반복 업무를 줄이고 싶은 사람, 코딩 없이 나만의 업무 방식을 클로드에게 가르치고 싶은 사람
+  description: >
+    스킬은 반복되는 일의 방식을 클로드에게 가르쳐 두는 '업무 매뉴얼'입니다.
+    스킬이 무엇인지, 기본 제공 스킬은 어떻게 켜고 쓰는지, 내 업무에 맞는 스킬은 어떻게 만드는지를
+    코드 없이 화면과 말로 따라 하며 익힙니다. 글쓰기·보고서·데이터 정리·기획·사무 직군별 레시피,
+    스킬이 안 불릴 때의 해결, 팀 공유와 안전 점검까지 담았습니다.
+  review_days: 30          # 기능과 메뉴 위치가 빠르게 바뀌므로 짧게 확인
+  show_drafts: false
+
+chapters:
+  - id: "01"
+    slug: what
+    title: 스킬이 뭔가요?
+    summary: 스킬이 무엇인지, 프롬프트·프로젝트와 어떻게 다른지, 어떤 일에 효과가 있는지 알아봅니다.
+    pages:
+      - { slug: overview,  title: "한 장으로 보는 스킬: 매번 설명하던 일을 업무 매뉴얼로 맡기기", tags: [기초] }
+      - { slug: compare,   title: "프롬프트·프로젝트·스킬, 뭐가 다른가요?", tags: [기초, 비교] }
+      - { slug: fit,       title: "스킬이 효과 있는 일, 없는 일: 내 업무 체크리스트", tags: [기초, 선택] }
+
+  - id: "02"
+    slug: use
+    title: 바로 써 보기
+    summary: 기본 제공 스킬을 켜고 끄는 법, 문서·표·PDF·슬라이드 만들기, 공식 예제 스킬 둘러보기를 익힙니다.
+    pages:
+      - { slug: toggle,    title: "스킬 켜고 끄기: 설정 화면 찾기", tags: [실습] }
+      - { slug: files,     title: "문서·표·PDF·슬라이드 만들기", tags: [실습] }
+      - { slug: revise,    title: "결과가 마음에 안 들 때 고쳐 달라고 하기", tags: [실습] }
+      - { slug: examples,  title: "공식 예제 스킬 둘러보기", tags: [실습, 예제] }
+
+  - id: "03"
+    slug: make
+    title: 내 스킬 만들기
+    summary: 내 업무에서 스킬 후보를 찾고, 인터뷰 방식으로 만들고, 올려서 테스트하는 과정을 따라 합니다.
+    pages:
+      - { slug: find,      title: "내 업무에서 스킬 후보 찾기: 같은 말을 세 번 했다면 후보", tags: [만들기] }
+      - { slug: creator,   title: "skill-creator에게 인터뷰받으며 만들기", tags: [만들기, 실습] }
+      - { slug: read,      title: "SKILL.md 읽는 법: 이름·설명·지침", tags: [만들기] }
+      - { slug: upload,    title: "올리고 켜기, 첫 테스트", tags: [만들기, 실습] }
+      - { slug: description, title: "좋은 설명 한 줄 쓰는 법: 스킬이 불리는 열쇠", tags: [만들기, 핵심] }
+
+  - id: "04"
+    slug: recipes
+    title: 직군별 레시피
+    summary: 글쓰기·보고서·데이터 정리·기획·사무·학습 업무에 바로 옮겨 쓸 수 있는 스킬 레시피를 담았습니다.
+    pages:
+      - { slug: writing,   title: "글쓰기: 내 문체·보도자료·블로그", tags: [레시피] }
+      - { slug: report,    title: "보고서·회의록: 우리 회사 서식대로", tags: [레시피] }
+      - { slug: data,      title: "엑셀·데이터 정리: 매주 하는 집계", tags: [레시피] }
+      - { slug: planning,  title: "기획·마케팅: 제안서·카피 점검", tags: [레시피] }
+      - { slug: office,    title: "사무·인사·총무: 공지·양식 채우기", tags: [레시피] }
+      - { slug: study,     title: "학습·연구: 자료 요약·인용 정리", tags: [레시피] }
+
+  - id: "05"
+    slug: trouble
+    title: 안 될 때
+    summary: 스킬이 안 불리거나 엉뚱할 때, 결과가 들쭉날쭉할 때, 업로드가 실패할 때의 해결법을 증상별로 찾습니다.
+    pages:
+      - { slug: not-called, title: "스킬이 안 불릴 때", tags: [문제해결] }
+      - { slug: wrong,      title: "엉뚱할 때 불릴 때", tags: [문제해결] }
+      - { slug: unstable,   title: "결과가 들쭉날쭉할 때", tags: [문제해결] }
+      - { slug: upload-fail, title: "업로드가 실패할 때", tags: [문제해결] }
+
+  - id: "06"
+    slug: improve
+    title: 다듬고 키우기
+    summary: 테스트 문장 세트로 전후를 비교하고, 스킬이 늘어났을 때 정리하고, 고친 이력을 남기는 법을 익힙니다.
+    pages:
+      - { slug: test,      title: "테스트 문장 세트 만들기: 전후 비교", tags: [운영] }
+      - { slug: organize,  title: "스킬 여러 개 정리하기", tags: [운영] }
+      - { slug: version,   title: "버전 관리: 고친 이력 남기기", tags: [운영] }
+
+  - id: "07"
+    slug: share
+    title: 함께 쓰기와 안전
+    summary: 팀원과 스킬을 공유하는 법, 외부 스킬을 가져오기 전 점검, 회사 자료와 개인정보를 다루는 원칙을 익힙니다.
+    pages:
+      - { slug: team,      title: "팀원과 공유하기", tags: [공유] }
+      - { slug: external,  title: "외부 스킬 가져오기 전 점검표", tags: [공유, 안전] }
+      - { slug: privacy,   title: "회사 자료·개인정보를 스킬에 넣지 않기", tags: [안전] }
+
+  - id: "08"
+    slug: updates
+    title: 갱신 노트
+    summary: 빠르게 바뀌는 기능과 메뉴 위치를 직접 확인한 것만 날짜와 함께 기록합니다.
+    pages:
+      - { slug: features,  title: "바뀐 기능 모음", tags: [갱신] }
+      - { slug: menus,     title: "메뉴 위치 변경 기록", tags: [갱신] }
+
+  - id: "90"
+    slug: appendix
+    title: 부록
+    summary: 복사해서 쓰는 스킬 템플릿, 용어집, 공식 문서 링크를 모았습니다.
+    pages:
+      - { slug: templates, title: "스킬 템플릿 모음: 복사해서 쓰기", tags: [부록] }
+      - { slug: glossary,  title: "용어집", tags: [부록] }
+      - { slug: links,     title: "공식 문서 링크", tags: [부록] }
