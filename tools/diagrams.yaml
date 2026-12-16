@@ -784,3 +784,169 @@ diagrams:
       - { icon: "📏", title: 규칙, desc: "*자료에 있는 것만*", ex: "인용엔 쪽·절", color: cyan }
       - { icon: "🚫", title: 하지 않는 일, desc: "*없는 출처* 만들기", ex: "제목만 보고 요약", color: violet }
     note: "일·순서·규칙·하지 않는 일, *네 가지*로 정리합니다"
+
+  # ───────────── 05장 안 될 때 ─────────────
+  - file: p05-1-comic-not-called.png
+    kicker: 05-1 · 안 불릴 때
+    layout: comic
+    columns: 2
+    title: "스킬이 *안 불릴 때*는 쉬운 것부터 — 4컷"
+    subtitle: 문제를 풀어 가는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🚪 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: "스킬을 올렸는데 *안 불려요*."}
+      caption: 문제
+    - color: amber
+      scene: 🔘 ⚙️
+      bubbles:
+      - {who: 🦊, side: right, text: "먼저 *스위치와 설정*부터 봐."}
+      caption: 원인
+    - color: cyan
+      scene: 🏷️ ✏️
+      bubbles:
+      - {who: 🦊, side: right, text: "그다음 *설명*에 부탁하는 말을 넣어 봐."}
+      caption: 고치기
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: "*자연스러운 말투*로도 시험해 볼게요!"}
+      caption: 확인
+    note: "*스위치 → 설정 → 설명 → 시험 문장* 순서로 확인합니다"
+
+  - file: p05-1-flow-check.png
+    kicker: 05-1 · 점검 순서
+    layout: flow
+    title: "안 불릴 때 *점검 순서*"
+    subtitle: 공식 문서의 관련 문장을 저자가 순서로 정리했습니다 (2026-12-16)
+    steps:
+      - { icon: "🔘", title: 스위치, desc: "스킬 목록에서\n*켜져 있나*", color: teal, ex: "회색이면 설정 확인" }
+      - { icon: "⚙️", title: 설정, desc: "*코드 실행·파일 생성*\n이 켜져 있나", color: amber, ex: "조직은 관리자 정책" }
+      - { icon: "🏷️", title: 설명, desc: "*하는 일 + 언제*\n가 모두 있나", color: cyan, ex: "사용 사례 더하기" }
+      - { icon: "🧪", title: 시험, desc: "*명시적·자연스러운*\n문장으로 시험", color: emerald, ex: "결과를 표로 기록" }
+
+  - file: p05-2-comic-wrong.png
+    kicker: 05-2 · 엉뚱할 때
+    layout: comic
+    columns: 2
+    title: "상관없는 때 불리면 *경계*를 적어요 — 4컷"
+    subtitle: 문제를 풀어 가는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🌀 😮
+      bubbles:
+      - {who: 🐣, side: left, text: "엉뚱한 부탁에도 스킬이 *불렸어요*."}
+      caption: 문제
+    - color: amber
+      scene: 🏷️ 🔍
+      bubbles:
+      - {who: 🦊, side: right, text: "설명이 *너무 일반적*이면 그래."}
+      caption: 원인
+    - color: cyan
+      scene: 🚧 ✏️
+      bubbles:
+      - {who: 🦊, side: right, text: "*~에는 사용하지 않습니다*를 적어 봐."}
+      caption: 고치기
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: "*비슷하지만 다른 부탁*으로 시험할게요!"}
+      caption: 확인
+    note: "설명을 *구체적으로* 쓰고 *경계*를 적은 뒤, *불리면 안 되는 문장*으로 시험합니다"
+
+  - file: p05-2-cards-fix.png
+    kicker: 05-2 · 고치는 방향
+    layout: cards
+    columns: 3
+    title: "엉뚱하게 불릴 때 *고치는 방향*"
+    subtitle: Anthropic 블로그 안내를 이 책이 정리했습니다 (2026-12-16)
+    cards:
+      - { icon: "🎯", title: 구체적으로, desc: "하는 일과 *대상*을 정확히", ex: "도와줍니다는 너무 막연", color: teal }
+      - { icon: "🚧", title: 경계 적기, desc: "*사용하지 않는 경우*를 설명에", ex: "월간 보고에는 사용 안 함", color: amber }
+      - { icon: "🚫", title: 못 하는 일, desc: "본문에 *하지 않는 일* 명시", ex: "오용을 막고 기대 관리", color: cyan }
+    note: "*비슷하지만 다른 부탁*이 경계를 가장 잘 보여 줍니다"
+
+  - file: p05-3-comic-unstable.png
+    kicker: 05-3 · 들쭉날쭉할 때
+    layout: comic
+    columns: 2
+    title: "같은 부탁인데 *결과가 달라요* — 4컷"
+    subtitle: 문제를 풀어 가는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🎲 😵
+      bubbles:
+      - {who: 🐣, side: left, text: "같은 부탁인데 *매번 모양이 달라요*."}
+      caption: 문제
+    - color: amber
+      scene: 📋 🔎
+      bubbles:
+      - {who: 🦊, side: right, text: "지침이 *느슨*한 걸 수 있어."}
+      caption: 원인
+    - color: cyan
+      scene: ✅ 📝
+      bubbles:
+      - {who: 🦊, side: right, text: "*성공 기준*과 *마무리 점검*을 적어 봐."}
+      caption: 고치기
+    - color: emerald
+      scene: 🔁 🎉
+      bubbles:
+      - {who: 🐣, side: left, text: "같은 부탁을 *세 번* 해서 비교할게요!"}
+      caption: 확인
+    note: "*구체화·예시·마무리 점검*을 더하고, 같은 부탁을 *여러 번* 해서 비교합니다"
+
+  - file: p05-3-cards-stable.png
+    kicker: 05-3 · 안정시키는 방법
+    layout: cards
+    columns: 3
+    title: "결과를 *안정시키는 방법*"
+    subtitle: 블로그·개발자 문서 권고를 정리했습니다 (효과는 직접 측정하지 않음)
+    cards:
+      - { icon: "🔬", title: 구체화, desc: "*순서·항목·길이*를 적기", ex: "잘 정리해는 막연", color: teal }
+      - { icon: "✅", title: 마무리 점검, desc: "답하기 전 *스스로 점검*할 목록", ex: "항목이 다 있나", color: amber }
+      - { icon: "🖼️", title: 예시, desc: "*좋은 결과의 모양*을 보여 주기", ex: "설명보다 분명하게 전달", color: cyan }
+    note: "고친 뒤에는 같은 부탁을 *다시 세 번* 해서 비교합니다"
+
+  - file: p05-4-comic-upload.png
+    kicker: 05-4 · 업로드 실패
+    layout: comic
+    columns: 2
+    title: "올라가지 않을 땐 *구조와 이름*부터 — 4컷"
+    subtitle: 문제를 풀어 가는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: ⬆️ ❌
+      bubbles:
+      - {who: 🐣, side: left, text: "ZIP을 올렸는데 *오류*가 나요."}
+      caption: 문제
+    - color: amber
+      scene: 🗜️ 📁
+      bubbles:
+      - {who: 🦊, side: right, text: "*맨 위에 스킬 폴더*가 있어야 해."}
+      caption: 원인
+    - color: cyan
+      scene: 🏷️ ✏️
+      bubbles:
+      - {who: 🦊, side: right, text: "폴더 이름이 *스킬 이름과 같은지* 봐."}
+      caption: 고치기
+    - color: emerald
+      scene: 🔁 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: "다시 묶어서 *올려 볼게요*!"}
+      caption: 확인
+    note: "오류의 대부분은 *ZIP 구조·이름·파일 누락*에서 나옵니다"
+
+  - file: p05-4-cards-check.png
+    kicker: 05-4 · 점검표
+    layout: cards
+    columns: 3
+    title: "업로드 실패 *점검표*"
+    subtitle: 지원 도움말 기준 (2026-12-16) · 직접 재현하지는 못함
+    cards:
+      - { icon: "🗜️", title: ZIP 구조, desc: "*맨 위*에 스킬 폴더", ex: "파일이 바로 있으면 잘못", color: teal }
+      - { icon: "🏷️", title: 이름 일치, desc: "폴더 이름 = *스킬 이름*", ex: "소문자·숫자·하이픈", color: amber }
+      - { icon: "📄", title: 파일 있음, desc: "폴더 안에 *SKILL.md*", ex: "표기는 문서마다 다름", color: cyan }
+      - { icon: "🔤", title: 문자와 길이, desc: "이름·설명의 *잘못된 문자*", ex: "설명은 짧게", color: violet }
+      - { icon: "📦", title: 크기, desc: "*크기 한도*를 넘지 않게", ex: "숫자는 문서에 없음", color: emerald }
+    note: "도움말이 든 원인은 *크기·이름·파일 누락·잘못된 문자*입니다"
