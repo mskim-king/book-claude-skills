@@ -31,3 +31,7 @@
   - [06-1. 테스트 문장 세트 만들기: 전후 비교](pages/06-1-test.md)
   - [06-2. 스킬 여러 개 정리하기](pages/06-2-organize.md)
   - [06-3. 버전 관리: 고친 이력 남기기](pages/06-3-version.md)
+- [07. 함께 쓰기와 안전](pages/07-share.md)
+  - [07-1. 팀원과 공유하기](pages/07-1-team.md)
+  - [07-2. 외부 스킬 가져오기 전 점검표](pages/07-2-external.md)
+  - [07-3. 회사 자료·개인정보를 스킬에 넣지 않기](pages/07-3-privacy.md)
