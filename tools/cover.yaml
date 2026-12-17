@@ -1,0 +1,19 @@
+# 표지 설정 — 수정 후 python tools/build_cover.py
+# (가제) 시리즈 편입(VOL.8)은 아직 정하지 않았습니다. 정해지면 series·vol 을 고칩니다.
+vol: "★"
+series: 비개발자 실무 가이드
+title: "클로드 *스킬*로|일 잘하기"
+title_size: 100
+primary: teal
+secondary: amber
+icons: ["📋", "🧩", "✅"]
+keywords: [스킬, 업무 매뉴얼, 반복 업무, 코드 없이, 팀 공유, 안전]
+author: ""
+
+style: fun
+bg: "#E8FBF7"
+hook: "매번 같은 설명, 이제 그만!"
+hero: "📋"
+bubble: "한 번 가르치면|계속 써요!"
+stickers: ["🧩", "📝", "✅", "🤖"]
+burst: "코드 없이|따라 하기"
