@@ -30,6 +30,18 @@
 | 08. 갱신 노트 | 빠르게 바뀌는 기능과 메뉴 위치를 직접 확인한 것만 날짜와 함께 기록합니다. |
 | 90. 부록 | 복사해서 쓰는 스킬 템플릿, 용어집, 공식 문서 링크를 모았습니다. |
 
+## 「AI 시대 데이터 실무 8부작」 시리즈
+
+시리즈 전체 소개: [AI 시대 데이터 실무 8부작](https://wikidocs.net/wiki/9013/)
+
+- [AI 300% 활용법](https://wikidocs.net/book/22293)
+- [가명정보 A to Z](https://wikidocs.net/book/22299)
+- [파이썬으로 시작하는 실전 퀀트 투자](https://wikidocs.net/book/22336)
+- [LLM × 온톨로지 무엇을 해야할까?](https://wikidocs.net/book/22298)
+- [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
+- [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
+- [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
+
 ## 저자
 
 저자명
