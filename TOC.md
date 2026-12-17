@@ -22,3 +22,8 @@
   - [04-4. 기획·마케팅: 제안서·카피 점검](pages/04-4-planning.md)
   - [04-5. 사무·인사·총무: 공지·양식 채우기](pages/04-5-office.md)
   - [04-6. 학습·연구: 자료 요약·인용 정리](pages/04-6-study.md)
+- [05. 안 될 때](pages/05-trouble.md)
+  - [05-1. 스킬이 안 불릴 때](pages/05-1-not-called.md)
+  - [05-2. 엉뚱할 때 불릴 때](pages/05-2-wrong.md)
+  - [05-3. 결과가 들쭉날쭉할 때](pages/05-3-unstable.md)
+  - [05-4. 업로드가 실패할 때](pages/05-4-upload-fail.md)
