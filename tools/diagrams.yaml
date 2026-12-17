@@ -1211,3 +1211,61 @@ diagrams:
         - "숫자는 *대화에서 그때그때*"
         - "이름·숫자를 바꾼 *가상 문서*"
     note: "소속 조직의 *보안 규정*이 있으면 그 규정이 우선합니다"
+
+  - file: p08-1-comic-changes.png
+    kicker: 08-1 · 바뀐 기능
+    layout: comic
+    columns: 2
+    title: "바뀐 기능은 *날짜와 출처*로 남깁니다 — 4컷"
+    subtitle: 소식을 접한 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📰 ✨
+      bubbles:
+      - {who: 🐣, side: left, text: "스킬에 *새 기능*이 생겼대요!"}
+      caption: 문제
+    - color: amber
+      scene: 📖 🔗
+      bubbles:
+      - {who: 🦊, side: right, text: "*공식 도움말*부터 읽어 봐."}
+      caption: 방법
+    - color: cyan
+      scene: 📝 📅
+      bubbles:
+      - {who: 🐣, side: left, text: "*날짜·출처*와 함께 표에 적었어요."}
+      caption: 적용
+    - color: emerald
+      scene: 🔄 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "관련 페이지의 *확인 날짜*도 고쳐."}
+      caption: 확인
+    note: "읽지 못한 변화는 *쓰지 않는 것*이 원칙입니다"
+
+  - file: p08-2-comic-menus.png
+    kicker: 08-2 · 메뉴 이름
+    layout: comic
+    columns: 2
+    title: "메뉴 이름이 *달라도* 당황하지 않기 — 4컷"
+    subtitle: 화면을 헤매는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🧭 😵
+      bubbles:
+      - {who: 🐣, side: left, text: "책의 메뉴가 *화면에 없어요*."}
+      caption: 문제
+    - color: amber
+      scene: 🔤 🔎
+      bubbles:
+      - {who: 🦊, side: right, text: "*Skills·Plugins·Customize*로 찾아 봐."}
+      caption: 방법
+    - color: cyan
+      scene: 🏢 🔒
+      bubbles:
+      - {who: 🐣, side: left, text: "조직 설정이 *막고* 있을 수도 있나요?"}
+      caption: 적용
+    - color: emerald
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "새 이름은 *날짜와 함께* 적어 둬."}
+      caption: 확인
+    note: "같은 기능도 *도움말 안에서 이름이 둘*일 수 있습니다"

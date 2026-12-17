@@ -35,3 +35,6 @@
   - [07-1. 팀원과 공유하기](pages/07-1-team.md)
   - [07-2. 외부 스킬 가져오기 전 점검표](pages/07-2-external.md)
   - [07-3. 회사 자료·개인정보를 스킬에 넣지 않기](pages/07-3-privacy.md)
+- [08. 갱신 노트](pages/08-updates.md)
+  - [08-1. 바뀐 기능 모음](pages/08-1-features.md)
+  - [08-2. 메뉴 위치 변경 기록](pages/08-2-menus.md)
