@@ -1077,3 +1077,137 @@ diagrams:
       - { icon: "📝", title: 변경 기록, desc: "*한 줄*씩 이유와 결과", ex: "날짜·무엇을·왜·결과", color: amber }
       - { icon: "⏪", title: 되돌리기, desc: "보관본으로 *다시 올리기*", ex: "기록에 '되돌림' 적기", color: cyan }
     note: "공유한 스킬을 고치면 *받은 사람도 바뀐 버전*을 받으므로 먼저 시험합니다"
+
+  - file: p07-1-comic-team.png
+    kicker: 07-1 · 팀에 공유
+    layout: comic
+    columns: 2
+    title: "공유는 *받는 사람의 일*에도 영향을 줍니다 — 4컷"
+    subtitle: 스킬을 나누려는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 👥 📦
+      bubbles:
+      - {who: 🐣, side: left, text: "제 스킬을 팀에도 *나눠 주고* 싶어요."}
+      caption: 문제
+    - color: amber
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "먼저 *시험 세트*와 *개인정보*부터 점검해."}
+      caption: 방법
+    - color: cyan
+      scene: 🔗 👤
+      bubbles:
+      - {who: 🐣, side: left, text: "*Share*로 한 명에게 먼저 보냈어요."}
+      caption: 적용
+    - color: emerald
+      scene: 📢 🔄
+      bubbles:
+      - {who: 🦊, side: right, text: "고치면 받은 사람 결과도 바뀌니 *알려 줘*."}
+      caption: 확인
+    note: "*점검 → 소수에게 공유 → 고치면 알리기* 순서로 갑니다"
+
+  - file: p07-1-flow-share.png
+    kicker: 07-1 · 공유 방법
+    layout: flow
+    title: "스킬을 나누는 *세 가지 길*"
+    subtitle: 지원 도움말 기준 (Team·Enterprise)
+    steps:
+      - { icon: "👤", title: "사람·그룹에게\n공유", desc: "점 세 개 메뉴 > *Share*", ex: "그룹은 Enterprise만", color: teal }
+      - { icon: "🏢", title: "조직 라이브러리\n올리기", desc: "*Publish to org*로 제출", ex: "스캔 통과 후 노출", color: amber }
+      - { icon: "🌐", title: "조직 전체\n배포", desc: "*Owner*가 설정에서 제공", ex: "Plugins & skills", color: cyan }
+    note: "받는 사람은 *보기 전용*이며, 직접 켜야 쓸 수 있습니다"
+
+  - file: p07-2-comic-external.png
+    kicker: 07-2 · 외부 스킬
+    layout: comic
+    columns: 2
+    title: "남이 만든 스킬은 *열어 보고* 씁니다 — 4컷"
+    subtitle: 외부 스킬을 발견한 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 🌐 📦
+      bubbles:
+      - {who: 🐣, side: left, text: "인터넷에서 *멋진 스킬*을 찾았어요!"}
+      caption: 문제
+    - color: amber
+      scene: 📂 👀
+      bubbles:
+      - {who: 🦊, side: right, text: "폴더 안 *모든 파일*을 열어 봤니?"}
+      caption: 방법
+    - color: cyan
+      scene: ⚠️ 🧾
+      bubbles:
+      - {who: 🐣, side: left, text: "스크립트가 있는데 *읽을 수가 없어요*."}
+      caption: 적용
+    - color: emerald
+      scene: 🚫 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "그럼 *쓰지 않는* 게 원칙이야."}
+      caption: 확인
+    note: "*출처 → 모든 파일 → 이상한 동작* 순서로 점검합니다"
+
+  - file: p07-2-cards-check.png
+    kicker: 07-2 · 점검표
+    layout: cards
+    columns: 3
+    title: "외부 스킬 *점검 일곱 가지*"
+    subtitle: 공식 보안 안내를 바탕으로 정리
+    cards:
+      - { icon: "1️⃣", title: 출처, desc: "*직접 만든 것* 또는 공식", color: teal }
+      - { icon: "2️⃣", title: 모든 파일, desc: "SKILL.md·스크립트·자료 *전부 열기*", color: amber }
+      - { icon: "3️⃣", title: 이상한 동작, desc: "*네트워크 호출·파일 접근*", color: cyan }
+      - { icon: "4️⃣", title: 외부 주소, desc: "*URL에서 가져오라*는 지침", color: emerald }
+      - { icon: "5️⃣", title: 설명과 일치, desc: "목적과 *실제 지침*이 같은가", color: teal }
+      - { icon: "6️⃣", title: 민감한 자료, desc: "*민감한 환경*에서 쓰지 않기", color: amber }
+      - { icon: "7️⃣", title: 동료가 준 것, desc: "*켜기 전에* 검토", color: cyan }
+    note: "읽을 수 없는 파일이 있으면 *쓰지 않는 것*이 원칙입니다"
+
+  - file: p07-3-comic-privacy.png
+    kicker: 07-3 · 개인정보
+    layout: comic
+    columns: 2
+    title: "스킬에는 *가상 값*만 넣습니다 — 4컷"
+    subtitle: 예시를 만드는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: teal
+      scene: 📄 😰
+      bubbles:
+      - {who: 🐣, side: left, text: "예시로 *실제 고객 파일*을 넣었어요."}
+      caption: 문제
+    - color: amber
+      scene: 🔎 🧹
+      bubbles:
+      - {who: 🦊, side: right, text: "*가상 값*으로 바꾸고 검색해 봐."}
+      caption: 방법
+    - color: cyan
+      scene: 🅰️ 🔢
+      bubbles:
+      - {who: 🐣, side: left, text: "*고객 A*, 숫자는 *대화에서* 줄게요."}
+      caption: 적용
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: "마지막은 *눈으로* 한 번 더 읽어."}
+      caption: 확인
+    note: "규칙은 스킬에, *사실과 숫자*는 대화에 둡니다"
+
+  - file: p07-3-compare-privacy.png
+    kicker: 07-3 · 넣지 말 것
+    layout: compare
+    title: "스킬에 *넣지 말 것*과 *대신 쓸 것*"
+    left:
+      title: 넣지 말 것
+      items:
+        - "고객·직원의 *이름·연락처·주민번호*"
+        - "*비밀번호·토큰* 같은 접속 정보"
+        - "*비공개 매출·계약 금액*"
+        - "*실제 문서 원본*"
+    right:
+      title: 대신 쓸 것
+      items:
+        - "*고객 A* 같은 가상 값"
+        - "적지 않고 *사람이 직접 입력*"
+        - "숫자는 *대화에서 그때그때*"
+        - "이름·숫자를 바꾼 *가상 문서*"
+    note: "소속 조직의 *보안 규정*이 있으면 그 규정이 우선합니다"
