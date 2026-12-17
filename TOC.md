@@ -38,3 +38,7 @@
 - [08. 갱신 노트](pages/08-updates.md)
   - [08-1. 바뀐 기능 모음](pages/08-1-features.md)
   - [08-2. 메뉴 위치 변경 기록](pages/08-2-menus.md)
+- [90. 부록](pages/90-appendix.md)
+  - [90-1. 스킬 템플릿 모음: 복사해서 쓰기](pages/90-1-templates.md)
+  - [90-2. 용어집](pages/90-2-glossary.md)
+  - [90-3. 공식 문서 링크](pages/90-3-links.md)
